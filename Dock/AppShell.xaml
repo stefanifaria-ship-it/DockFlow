@@ -1,0 +1,56 @@
+<Shell
+    x:Class="Dock.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:pages="clr-namespace:Dock"
+    >
+
+    <Shell.FlyoutHeader>
+        <Grid HeightRequest="160" BackgroundColor="#001B7A">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="8">
+
+                <Image 
+                    Source="logo.png"
+                    HeightRequest="60"
+                    HorizontalOptions="Center"/>
+
+                <Label 
+                    Text="DockFlow"
+                    TextColor="White"
+                    FontSize="20"
+                    HorizontalOptions="Center"/>
+
+            </VerticalStackLayout>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <FlyoutItem Title="Início" Icon ="casa.png">
+        <ShellContent ContentTemplate="{DataTemplate pages:Protegida}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Em andamento" Icon="andamento.png">
+        <ShellContent Title="Em andamento" ContentTemplate="{DataTemplate pages:Andamento}" />
+    </FlyoutItem>
+    
+    <FlyoutItem Title="Finalizados" Icon="finalizado.png">
+        <ShellContent Title="Finalizados" ContentTemplate="{DataTemplate pages:Finalizados}"/>
+    </FlyoutItem>
+    
+    <FlyoutItem Title="reprovados" Icon="reprovado.png">
+        <ShellContent Title="Reprovados" ContentTemplate="{DataTemplate pages:Reprovados}"/>
+    </FlyoutItem>
+
+    <Shell.FlyoutFooter>
+        <Grid Padding="20">
+
+            <Button 
+            Text="Sair"
+            Clicked="MenuItem_Clicked"
+            BackgroundColor="#0024A8"
+            TextColor="White"
+            CornerRadius="10"/>
+
+        </Grid>
+    </Shell.FlyoutFooter>
+
+</Shell>
