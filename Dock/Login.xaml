@@ -2,7 +2,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Dock.Login"
              Title="Login"
-             BackgroundColor="DarkBlue">
+             >
 
     <Grid>
 
@@ -22,33 +22,21 @@
                 FontSize="42"
                 FontAttributes="Bold"
                 FontFamily="PTSerif"
-                TextColor="DarkBlue"
+                TextColor="#ADD8E6"
                 HorizontalOptions="Center"/>
 
            
-            <Frame
-                BackgroundColor="White"
-                CornerRadius="20"
-                Padding="20"
-                HasShadow="True">
+            <Label Text="Usuário"/>
+            <Entry x:Name="txt_usuario" Placeholder="Digite o usuário"/>
 
-                <VerticalStackLayout Spacing="10">
+            <Label Text="Senha"/>
+            <Entry x:Name="txt_senha" Placeholder="Digite a senha" IsPassword="True"/>
 
-                    <Label Text="Usuário"/>
-                    <Entry x:Name="txt_usuario" Placeholder="Digite o usuário"/>
-
-                    <Label Text="Senha"/>
-                    <Entry x:Name="txt_senha" Placeholder="Digite a senha" IsPassword="True"/>
-
-                    <Button Text="Entrar"
-                            Clicked="Button_Clicked"
-                            BackgroundColor="DarkBlue"
-                            TextColor="White"
-                            CornerRadius="10"/>
-
-                </VerticalStackLayout>
-            </Frame>
-
+            <Button Text="Entrar"
+                    Clicked="Button_Clicked"
+                    BackgroundColor="#001B7A"
+                    TextColor="#FFFFFF"
+                    CornerRadius="10"/>
         </VerticalStackLayout>
 
     </Grid>

@@ -13,13 +13,7 @@
                     Source="logo.png"
                     HeightRequest="60"
                     HorizontalOptions="Center"/>
-
-                <Label 
-                    Text="DockFlow"
-                    TextColor="White"
-                    FontSize="20"
-                    HorizontalOptions="Center"/>
-
+                
             </VerticalStackLayout>
         </Grid>
     </Shell.FlyoutHeader>
@@ -47,7 +41,7 @@
             Text="Sair"
             Clicked="MenuItem_Clicked"
             BackgroundColor="#0024A8"
-            TextColor="White"
+            TextColor="#FFFFFF"
             CornerRadius="10"/>
 
         </Grid>
