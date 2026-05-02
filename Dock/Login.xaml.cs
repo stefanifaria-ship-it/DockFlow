@@ -7,42 +7,44 @@ public partial class Login : ContentPage
         InitializeComponent();
     }
 
-    private async void Button_Clicked(object sender, EventArgs e)
+    private async void Button_Clicked(object? sender, EventArgs e)
     {
         try
         {
             List<DadosUsuarios> lista_usuarios = new List<DadosUsuarios>()
             {
-                new DadosUsuarios() { Usuario = "admin", Senha = "admin" },
-                new DadosUsuarios() { Usuario = "user", Senha = "user" }
+                new DadosUsuarios() { Usuario = "admin", Senha = "admin", Tipo = "Admin" },
+                new DadosUsuarios() { Usuario = "user", Senha = "user", Tipo = "User" },
+
             };
 
             DadosUsuarios dados_digitados = new DadosUsuarios()
 
             {
-                Usuario = txt_usuario.Text,
-                Senha = txt_senha.Text
+                Usuario = txt_usuario.Text ?? "",
+                Senha = txt_senha.Text ?? ""
             };
 
-            if (lista_usuarios.Any(i => dados_digitados.Usuario == i.Usuario &&
-                                       dados_digitados.Senha == i.Senha))
+            var usuario_encontrado = lista_usuarios.FirstOrDefault(i =>
+            dados_digitados.Usuario == i.Usuario &&
+            dados_digitados.Senha == i.Senha);
+
+            if (usuario_encontrado != null)
             {
+                await SecureStorage.Default.SetAsync("usuario_logado", usuario_encontrado.Usuario);
+                await SecureStorage.Default.SetAsync("tipo_usuario", usuario_encontrado.Tipo);
 
-                await SecureStorage.Default.SetAsync("usuario_logado", dados_digitados.Usuario);
-
-                App.Current.MainPage = new AppShell();
+                Application.Current?.Windows[0].Page = new AppShell();
             }
             else
             {
                 throw new Exception("Usuario ou senha incorretos");
             }
 
-
-
         }
         catch (Exception ex)
         {
-            await DisplayAlert("Ops", ex.Message, "Fechar");
+            await DisplayAlertAsync("Ops", ex.Message, "Fechar");
         }
     }
 }

@@ -8,7 +8,8 @@ namespace Dock
 {
     internal class DadosUsuarios
     {
-        public string Usuario { get; set; }
-        public string Senha { get; set; }
+        public string Usuario { get; set; } = "";
+        public string Senha { get; set; } = "";
+        public string Tipo { get; set; } = "";
     }
 }
