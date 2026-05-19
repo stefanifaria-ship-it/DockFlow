@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Dock.NovoProcesso"
+             BackgroundColor="White"
+             >
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Novo Processo" FontSize="22" FontAttributes="Bold"/>
+
+            <Entry x:Name="txtCliente" Placeholder="Nome do Cliente"/>
+            <Entry x:Name="txtProcesso" Placeholder="Nome do Processo"/>
+            <Entry x:Name="txtEmail" Placeholder="Email"/>
+            <Entry x:Name="txtTelefone" Placeholder="Telefone"/>
+
+            <Label Text="Documentos" FontAttributes="Bold"/>
+
+            <Button Text="Adicionar PDF"
+                    Clicked="BtnSelecionarPDF_Clicked"
+                    BackgroundColor="#001B7A"
+                    TextColor="White"
+                    VerticalOptions="Center"
+                    />
+            <Label x:Name="lblPDF" Text="Nenhum arquivo selecionado"/>
+
+            <Button Text="Salvar"
+                Clicked="BtnSalvar_Clicked"
+                BackgroundColor="#001B7A"
+                TextColor="White"
+                HorizontalOptions="Center"
+                Margin="50"
+                CornerRadius="10"/>
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
