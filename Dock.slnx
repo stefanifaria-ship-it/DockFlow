@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="Dock/Dock.csproj" />
+  <Folder Name="/Itens de Solução/" />
+  <Project Path="Dock/Dock.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
