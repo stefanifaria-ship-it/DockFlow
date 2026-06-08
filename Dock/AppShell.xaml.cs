@@ -6,6 +6,8 @@ public partial class AppShell : Shell
     {
         InitializeComponent();
         VerificarUsuario();
+        // Registra a rota para a página de detalhes do processo
+        Routing.RegisterRoute("processdetail", typeof(ProcessDetailPage));
     }
 
     private async void VerificarUsuario()
@@ -34,5 +36,11 @@ public partial class AppShell : Shell
     private void Button_Clicked(object sender, EventArgs e)
     {
 
+    }
+
+    private async void OpenAndamento_Clicked(object sender, EventArgs e)
+    {
+        // Navega até a rota do FlyoutItem EmAndamento
+        await Shell.Current.GoToAsync("//EmAndamento");
     }
 }

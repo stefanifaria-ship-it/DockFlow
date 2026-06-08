@@ -20,6 +20,9 @@
                 <Label Text="10 processos"
                        TextColor="#FFFFFF"/>
             </VerticalStackLayout>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="EmAndamento_Tapped" NumberOfTapsRequired="1" />
+            </Border.GestureRecognizers>
 
         </Border>
 
@@ -37,6 +40,9 @@
                 <Label Text="5 processos"
                        TextColor="#000000"/>
             </VerticalStackLayout>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Finalizados_Tapped" NumberOfTapsRequired="1" />
+            </Border.GestureRecognizers>
 
         </Border>
 
@@ -54,6 +60,9 @@
                 <Label Text="2 processos"
                        TextColor="#FFFFFF"/>
             </VerticalStackLayout>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Reprovados_Tapped" NumberOfTapsRequired="1" />
+            </Border.GestureRecognizers>
 
         </Border>
 

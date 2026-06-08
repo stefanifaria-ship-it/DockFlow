@@ -93,6 +93,9 @@
 	  <MauiXaml Update="NovoProcesso.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="ProcessDetailPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Protegida.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

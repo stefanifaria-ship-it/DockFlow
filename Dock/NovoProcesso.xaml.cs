@@ -26,17 +26,20 @@ public partial class NovoProcesso : ContentPage
             return;
         }
 
-        await DisplayAlertAsync("Sucesso", "Processo criado!", "OK");
-
-        await Navigation.PopAsync();
-
-        ProcessoService.ListaProcessos.Add(new Processo
+        var novo = new Processo
         {
             Cliente = cliente,
             NomeProcesso = processo,
             Status = "Andamento",
-            CaminhoPDF = caminhoPDF
-        });
+            CaminhoPDF = caminhoPDF,
+            Email = txtEmail.Text ?? "",
+            Telefone = txtTelefone.Text ?? ""
+        };
+
+        await ProcessoService.SaveProcessoAsync(novo);
+
+        await DisplayAlertAsync("Sucesso", "Processo criado!", "OK");
+        await Navigation.PopAsync();
     }
 
 

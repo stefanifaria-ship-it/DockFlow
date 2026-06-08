@@ -5,7 +5,8 @@
              BackgroundColor="White"
              Title="">
 
-    <CollectionView x:Name="listaProcessos">
+    <VerticalStackLayout Spacing="0">
+        <CollectionView x:Name="listaProcessos" VerticalOptions="FillAndExpand">
         <CollectionView.ItemTemplate>
             <DataTemplate>
 
@@ -25,6 +26,10 @@
 
                             <Label Text="{Binding NomeProcesso}" 
                                    FontSize="14"/>
+
+                            <Label Text="{Binding Email}"
+                                   FontSize="12"
+                                   TextColor="Gray"/>
 
                             <Label Text="{Binding Status}" 
                                    FontSize="12"
@@ -51,6 +56,11 @@
                                         BackgroundColor="#001B7A"
                                         TextColor="White"/>
 
+                                <Button Text="Detalhes"
+                                        Clicked="Detalhes_Clicked"
+                                        BackgroundColor="#007ACC"
+                                        TextColor="White"/>
+
                             </HorizontalStackLayout>
 
                         </VerticalStackLayout>
@@ -62,5 +72,14 @@
             </DataTemplate>
         </CollectionView.ItemTemplate>
     </CollectionView>
+
+        <Button Text="Voltar"
+                BackgroundColor="#777"
+                TextColor="White"
+                Clicked="BtnVoltar_Clicked"
+                CornerRadius="8"
+                Margin="20" />
+
+    </VerticalStackLayout>
 
 </ContentPage>

@@ -19,4 +19,20 @@ public partial class Protegida : ContentPage
         await Navigation.PushAsync(new NovoProcesso());
 
     }
+
+    private async void EmAndamento_Tapped(object? sender, EventArgs e)
+    {
+        // Navega até a rota definida no AppShell para o FlyoutItem EmAndamento
+        await Shell.Current.GoToAsync("//EmAndamento");
+    }
+
+    private async void Finalizados_Tapped(object? sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("//Finalizados");
+    }
+
+    private async void Reprovados_Tapped(object? sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("//Reprovados");
+    }
 }

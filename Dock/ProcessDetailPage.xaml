@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Dock.ProcessDetailPage"
+             Title="ProcessDetailPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Detalhes do Processo" FontSize="20" FontAttributes="Bold" />
+
+            <Label Text="Cliente" FontAttributes="Bold" />
+            <Label Text="{Binding Cliente}" />
+
+            <Label Text="Nome do Processo" FontAttributes="Bold" />
+            <Label Text="{Binding NomeProcesso}" />
+
+            <Label Text="Email" FontAttributes="Bold" />
+            <Label Text="{Binding Email}" />
+
+            <Label Text="Telefone" FontAttributes="Bold" />
+            <Label Text="{Binding Telefone}" />
+
+            <Label Text="Status" FontAttributes="Bold" />
+            <Label Text="{Binding Status}" TextColor="Orange" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Abrir PDF" Clicked="AbrirPDF_Clicked" BackgroundColor="#001B7A" TextColor="White" />
+                <Button Text="Voltar" Clicked="Voltar_Clicked" BackgroundColor="#777" TextColor="White" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

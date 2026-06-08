@@ -14,24 +14,33 @@
                     Source="logo.png"
                     HeightRequest="60"
                     HorizontalOptions="Center"/>
+
+                <Button
+                    Text="Em andamento"
+                    BackgroundColor="Green"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HorizontalOptions="Center"
+                    Margin="0,10,0,0"
+                    Clicked="OpenAndamento_Clicked" />
                 
             </VerticalStackLayout>
         </Grid>
     </Shell.FlyoutHeader>
 
-    <FlyoutItem Title="Início" Icon ="casa.png">
+    <FlyoutItem Title="Início" Icon ="casa.png" Route="Protegida">
         <ShellContent ContentTemplate="{DataTemplate pages:Protegida}" />
     </FlyoutItem>
 
-    <FlyoutItem Title="Em andamento" Icon="andamento.png">
+    <FlyoutItem Title="Em andamento" Icon="andamento.png" Route="EmAndamento">
         <ShellContent Title="Em andamento" ContentTemplate="{DataTemplate pages:Andamento}" />
     </FlyoutItem>
     
-    <FlyoutItem Title="Finalizados" Icon="finalizado.png">
+    <FlyoutItem Title="Finalizados" Icon="finalizado.png" Route="Finalizados">
         <ShellContent Title="Finalizados" ContentTemplate="{DataTemplate pages:Finalizados}"/>
     </FlyoutItem>
     
-    <FlyoutItem Title="reprovados" Icon="reprovado.png">
+    <FlyoutItem Title="reprovados" Icon="reprovado.png" Route="Reprovados">
         <ShellContent Title="Reprovados" ContentTemplate="{DataTemplate pages:Reprovados}"/>
     </FlyoutItem>
 
