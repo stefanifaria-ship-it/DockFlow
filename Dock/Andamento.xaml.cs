@@ -86,6 +86,12 @@ public partial class Andamento : ContentPage
         }
     }
 
+    private async void Pesquisar_Clicked(object sender, EventArgs e)
+    {
+        // Navega para a página de pesquisa
+        await Shell.Current.GoToAsync("searchpage");
+    }
+
     private async void BtnVoltar_Clicked(object? sender, EventArgs e)
     {
         await Shell.Current.GoToAsync("//Protegida");

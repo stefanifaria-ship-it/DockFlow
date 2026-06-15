@@ -2,12 +2,17 @@
 
 public partial class AppShell : Shell
 {
+
     public AppShell()
     {
         InitializeComponent();
         VerificarUsuario();
         // Registra a rota para a página de detalhes do processo
         Routing.RegisterRoute("processdetail", typeof(ProcessDetailPage));
+        // Registra rota para SearchPage para navegação por rota
+        Routing.RegisterRoute("searchpage", typeof(SearchPage));
+
+
     }
 
     private async void VerificarUsuario()
@@ -42,5 +47,11 @@ public partial class AppShell : Shell
     {
         // Navega até a rota do FlyoutItem EmAndamento
         await Shell.Current.GoToAsync("//EmAndamento");
+    }
+
+    private async void PesquisarMenuItem_Clicked(object sender, EventArgs e)
+    {
+        // Abre a página de pesquisa diretamente (instância em código)
+        await Shell.Current.Navigation.PushAsync(new SearchPage());
     }
 }

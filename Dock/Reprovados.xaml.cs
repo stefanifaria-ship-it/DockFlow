@@ -51,6 +51,12 @@ public partial class Reprovados : ContentPage
 		await Shell.Current.GoToAsync("//Protegida");
 	}
 
+	private async void Pesquisar_Clicked(object sender, EventArgs e)
+	{
+		// Navega para a página de pesquisa (SearchPage)
+		await Shell.Current.GoToAsync("searchpage");
+	}
+
 	private async void VerMotivo_Clicked(object? sender, EventArgs e)
 	{
 		var processo = (sender as Button)?.BindingContext as Processo;

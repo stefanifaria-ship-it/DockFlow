@@ -102,6 +102,7 @@
 	  <MauiXaml Update="Reprovados.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+
 	</ItemGroup>
 
 </Project>

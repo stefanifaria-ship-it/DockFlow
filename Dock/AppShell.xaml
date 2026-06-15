@@ -32,6 +32,7 @@
         <ShellContent ContentTemplate="{DataTemplate pages:Protegida}" />
     </FlyoutItem>
 
+
     <FlyoutItem Title="Em andamento" Icon="andamento.png" Route="EmAndamento">
         <ShellContent Title="Em andamento" ContentTemplate="{DataTemplate pages:Andamento}" />
     </FlyoutItem>
@@ -42,6 +43,11 @@
     
     <FlyoutItem Title="reprovados" Icon="reprovado.png" Route="Reprovados">
         <ShellContent Title="Reprovados" ContentTemplate="{DataTemplate pages:Reprovados}"/>
+        <!-- Pesquisa removida daqui; acesso via botão dentro da página Reprovados -->
+    </FlyoutItem>
+    <!-- Pesquisa acessível via menu lateral -->
+    <FlyoutItem Title="Pesquisar" Icon="search.svg" Route="Pesquisar">
+        <ShellContent Title="Pesquisar" ContentTemplate="{DataTemplate pages:SearchPage}" />
     </FlyoutItem>
 
     <Shell.FlyoutFooter>
